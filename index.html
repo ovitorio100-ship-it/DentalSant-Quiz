@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Facetas Dentárias | Transforme Seu Sorriso com Naturalidade — Dental Santé</title>
+    <meta name="description" content="Realce sua autoestima com Facetas Dentárias de porcelana em Recife. Sorriso harmônico, natural e duradouro. Agende sua avaliação na Clínica Dental Santé!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-KKWH3LS9');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KKWH3LS9"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Background Premium com Efeito de Luz e Desfoque -->
+    <div class="bg-wrapper">
+        <div class="bg-gradient-overlay"></div>
+        <div class="bg-radial-glow"></div>
+        <!-- Imagem de fundo luxuosa da clínica -->
+        <div class="bg-image"></div>
+    </div>
+
+    <!-- Container Principal do Simulador -->
+    <main class="quiz-container" id="quiz-container">
+        
+        <!-- Header / Barra de Progresso (Oculto na Tela de Entrada e Obrigado) -->
+        <header class="quiz-header" id="quiz-header" style="display: none;">
+            <div class="progress-info">
+                <button type="button" class="btn-back" id="btn-back" aria-label="Voltar etapa">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </button>
+                <span class="step-indicator" id="step-indicator">Etapa 1 de 7</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar-fill" id="progress-bar-fill"></div>
+            </div>
+        </header>
+
+        <!-- Form Principal -->
+        <form id="funnel-form" novalidate>
+            
+            <!-- TELA 0: Entrada (Intro Premium) -->
+            <section class="quiz-step active" id="step-0" data-step="0">
+                <div class="step-content intro-content">
+                    <div class="logo-area">
+                        <img src="https://institutodentalsante.com.br/wp-content/uploads/2025/04/DentalSant-_Horizontal_Negativa-300x89-1.webp" alt="Dental Santé" class="logo-img" width="180">
+                        <span class="logo-sub">TRANSFORMANDO SORRISOS EM FELICIDADE</span>
+                    </div>
+                    
+                    <h1 class="headline-primary">Seu sorriso merece<br>a melhor versão.</h1>
+                    <p class="subheadline-primary">Descubra como as Facetas de Porcelana da Dental Santé criam sorrisos naturais, harmônicos e duradouros — com tecnologia de última geração e mais de <strong>13 anos</strong> de experiência.</p>
+                    
+                    <div class="intro-badges">
+                        <div class="badge-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <span>+83 mil tratamentos</span>
+                        </div>
+                        <div class="badge-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+                            <span>Avaliação em 2 min</span>
+                        </div>
+                        <div class="badge-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            <span>+21 mil vidas transformadas</span>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-primary ripple" id="btn-start">
+                        <span>Descobrir Meu Sorriso Ideal</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                    
+                    <p class="intro-trust-line">Piedade, Jaboatão dos Guararapes · Recife/PE</p>
+                </div>
+            </section>
+
+            <!-- TELA 1: Pergunta de Dor (Queixa Inicial) -->
+            <section class="quiz-step" id="step-1" data-step="1">
+                <div class="step-content">
+                    <span class="step-tagline">Etapa 1: Diagnóstico Inicial</span>
+                    <h2 class="question-title">Ao olhar no espelho, o que mais te incomoda no seu sorriso hoje?</h2>
+                    
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="dor" value="Cor (Dentes amarelados/manchas)" required>
+                            <div class="option-card-content">
+                                <div class="option-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a3 3 0 0 0 6 0v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"/></svg>
+                                </div>
+                                <div class="option-details">
+                                    <span class="option-text">A cor</span>
+                                    <span class="option-sub">Dentes amarelados, escurecidos ou manchados</span>
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card">
+                            <input type="radio" name="dor" value="Formato (Pequenos/desgastados/espaços)">
+                            <div class="option-card-content">
+                                <div class="option-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 17v-4h6v4"/></svg>
+                                </div>
+                                <div class="option-details">
+                                    <span class="option-text">O formato</span>
+                                    <span class="option-sub">Dentes curtos, desgastados ou com espaçamento (diastemas)</span>
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card">
+                            <input type="radio" name="dor" value="Assimetria ou gengiva aparente">
+                            <div class="option-card-content">
+                                <div class="option-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8-8-3.6-8-8z"/><path d="M12 2v20M2 12h20"/></svg>
+                                </div>
+                                <div class="option-details">
+                                    <span class="option-text">Assimetria ou gengiva</span>
+                                    <span class="option-sub">Desalinhamento visível ou excesso de gengiva ao sorrir</span>
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card">
+                            <input type="radio" name="dor" value="Tratamentos antigos">
+                            <div class="option-card-content">
+                                <div class="option-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                                </div>
+                                <div class="option-details">
+                                    <span class="option-text">Restaurações antigas</span>
+                                    <span class="option-sub">Restaurações de resina escurecidas ou insatisfatórias</span>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TELA 2: A Clínica Dental Santé (Apresentação e Autoridade) -->
+            <section class="quiz-step" id="step-2" data-step="2">
+                <div class="step-content clinic-showcase-content">
+                    <div class="authority-layout">
+                        <div class="clinic-image-wrapper">
+                            <div class="clinic-image"></div>
+                            <div class="clinic-tag">Referência em Recife desde 2013</div>
+                        </div>
+                        
+                        <div class="clinic-info">
+                            <span class="step-tagline">Conheça a Dental Santé</span>
+                            <h2 class="headline-secondary">Especialistas em transformar sorrisos com naturalidade.</h2>
+                            <p class="authority-text">
+                                Somos especializados em estética odontológica e orofacial. A Dental Santé é uma clínica conceito em Piedade, Jaboatão — com ampla estrutura física, ambientes exclusivos e tecnologia de última geração.
+                            </p>
+                            
+                            <div class="clinic-stats-row">
+                                <div class="clinic-stat">
+                                    <span class="stat-number">+13</span>
+                                    <span class="stat-label">anos</span>
+                                </div>
+                                <div class="clinic-stat">
+                                    <span class="stat-number">+21mil</span>
+                                    <span class="stat-label">vidas</span>
+                                </div>
+                                <div class="clinic-stat">
+                                    <span class="stat-number">+7</span>
+                                    <span class="stat-label">prêmios</span>
+                                </div>
+                            </div>
+                            
+                            <ul class="clinic-benefits-list">
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span>Equipe de especialistas experientes e renomados</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span>Técnicas modernas com fresadora digital 3D</span>
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span>Acompanhamento exclusivo mensal pós-tratamento</span>
+                                </li>
+                            </ul>
+
+                            <button type="button" class="btn-primary ripple btn-next-only" id="btn-continue-clinic">
+                                <span>Ver Resultados Reais</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TELA 3: Antes & Depois Interativo (Slider de Comparação) -->
+            <section class="quiz-step" id="step-3" data-step="3">
+                <div class="step-content comparison-content">
+                    <span class="step-tagline">Casos Reais</span>
+                    <h2 class="question-title">Veja a transformação com Facetas de Porcelana</h2>
+                    <p class="question-subtitle">Arraste o botão para comparar o antes e depois de pacientes reais da Dental Santé. Lentes de contato dental: laminados de porcelana super finos, feitos em fresadora e colados sobre os dentes.</p>
+                    
+                    <!-- Slider Comparador Interativo -->
+                    <div class="before-after-slider-container">
+                        <div class="before-after-slider" id="before-after-slider">
+                            <!-- Imagem "Depois" (Fica por baixo) -->
+                            <div class="slider-image image-after"></div>
+                            
+                            <!-- Imagem "Antes" (Fica por cima com largura variável controlada via JS) -->
+                            <div class="slider-image image-before" id="slider-before-img"></div>
+                            
+                            <!-- Barra de Controle do Arraste -->
+                            <div class="slider-handle" id="slider-handle">
+                                <span class="handle-line"></span>
+                                <div class="handle-button">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                                </div>
+                                <span class="handle-line"></span>
+                            </div>
+                            
+                            <!-- Etiquetas Visuais -->
+                            <span class="badge-slider badge-before">Antes</span>
+                            <span class="badge-slider badge-after">Depois</span>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-primary ripple btn-next-only" id="btn-continue-beforeafter">
+                        <span>Continuar Avaliação Estética</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- TELA 4: Pergunta de Qualificação Ocupacional -->
+            <section class="quiz-step" id="step-4" data-step="4">
+                <div class="step-content">
+                    <span class="step-tagline">Etapa 4: Alinhamento de Perfil</span>
+                    <h2 class="question-title">Qual a sua área de atuação profissional?</h2>
+                    
+                    <div class="options-grid horizontal-grid">
+                        <label class="option-card compact">
+                            <input type="radio" name="atuacao" value="Empresário(a)" required>
+                            <div class="option-card-content">
+                                <span class="option-text">Empresário(a)</span>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card compact">
+                            <input type="radio" name="atuacao" value="Cargo de Liderança (Executivo/Diretor)">
+                            <div class="option-card-content">
+                                <span class="option-text">Cargo de Liderança <small>(Executivo/Diretor)</small></span>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card compact">
+                            <input type="radio" name="atuacao" value="Profissional Liberal">
+                            <div class="option-card-content">
+                                <span class="option-text">Profissional Liberal</span>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card compact">
+                            <input type="radio" name="atuacao" value="Servidor Público">
+                            <div class="option-card-content">
+                                <span class="option-text">Servidor Público</span>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card compact">
+                            <input type="radio" name="atuacao" value="Outros">
+                            <div class="option-card-content">
+                                <span class="option-text">Outros</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TELA 5: Filtro de Orçamento (Lógica Condicional) -->
+            <section class="quiz-step" id="step-5" data-step="5">
+                <div class="step-content">
+                    <span class="step-tagline">Etapa 5: Planejamento Financeiro</span>
+                    <h2 class="question-title">Qual a sua expectativa de investimento para esse projeto definitivo no seu sorriso?</h2>
+                    
+                    <div class="options-grid budget-grid">
+                        <label class="option-card">
+                            <input type="radio" name="orcamento" value="Acima de R$ 25.000" data-qualification="Lead_AAA" required>
+                            <div class="option-card-content">
+                                <div class="option-badge">Destaque</div>
+                                <div class="option-details">
+                                    <span class="option-text">Projeto Premium Estético</span>
+                                    <span class="option-sub">Focando na mais alta qualidade e exclusividade (Acima de R$ 25.000)</span>
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card">
+                            <input type="radio" name="orcamento" value="R$ 10.000 a R$ 25.000" data-qualification="Lead_Bom">
+                            <div class="option-card-content">
+                                <div class="option-details">
+                                    <span class="option-text">Excelente Custo-Benefício</span>
+                                    <span class="option-sub">Transformação equilibrada com alta durabilidade (R$ 10.000 a R$ 25.000)</span>
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card">
+                            <input type="radio" name="orcamento" value="Abaixo de R$ 10.000" data-qualification="Desqualificado">
+                            <div class="option-card-content">
+                                <div class="option-details">
+                                    <span class="option-text">Propostas Compactas</span>
+                                    <span class="option-sub">Opções mais simples ou pontuais (Abaixo de R$ 10.000)</span>
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="option-card">
+                            <input type="radio" name="orcamento" value="Menor preço do mercado" data-qualification="Desqualificado">
+                            <div class="option-card-content">
+                                <div class="option-details">
+                                    <span class="option-text">Foco em Economia</span>
+                                    <span class="option-sub">Busco priorizar o menor preço disponível do mercado</span>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TELA 6: Captura de Leads VIP -->
+            <section class="quiz-step" id="step-6" data-step="6">
+                <div class="step-content capture-content">
+                    <span class="step-tagline">Etapa 6: Validação Final</span>
+                    <h2 class="question-title">Ótimas respostas! Você tem o perfil ideal.</h2>
+                    <p class="question-subtitle">Preencha seus dados para agendar sua avaliação estética presencial na Dental Santé.</p>
+                    
+                    <div class="form-group-wrapper">
+                        <!-- Input Nome -->
+                        <div class="form-group">
+                            <label for="lead-name">Nome Completo</label>
+                            <div class="input-icon-wrapper">
+                                <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                                <input type="text" id="lead-name" name="name" placeholder="Ex: Ana Maria Silva" required autocomplete="name">
+                            </div>
+                            <span class="error-msg" id="error-lead-name">Por favor, insira seu nome completo.</span>
+                        </div>
+
+                        <!-- Input Email -->
+                        <div class="form-group">
+                            <label for="lead-email">E-mail de Contato</label>
+                            <div class="input-icon-wrapper">
+                                <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                <input type="email" id="lead-email" name="email" placeholder="Ex: voce@exemplo.com" required autocomplete="email">
+                            </div>
+                            <span class="error-msg" id="error-lead-email">Por favor, insira um e-mail válido.</span>
+                        </div>
+
+                        <!-- Input WhatsApp -->
+                        <div class="form-group">
+                            <label for="lead-phone">WhatsApp Direto</label>
+                            <div class="input-icon-wrapper">
+                                <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                <input type="tel" id="lead-phone" name="phone" placeholder="+55 (11) 99999-9999" required autocomplete="tel">
+                            </div>
+                            <span class="error-msg" id="error-lead-phone">Por favor, insira um WhatsApp válido no formato +55 (DD) 9XXXX-XXXX.</span>
+                        </div>
+                    </div>
+
+                    <div class="lgpd-notice">
+                        Ao prosseguir, você aceita nossa política de privacidade e autoriza o contato exclusivo da nossa Concierge VIP.
+                    </div>
+
+                    <button type="submit" class="btn-primary ripple" id="btn-submit">
+                        <span id="btn-submit-text">Verificar Agenda Disponível</span>
+                        <div class="loader" id="submit-loader" style="display: none;"></div>
+                        <svg id="btn-submit-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- TELA 7: Agendamento Pré-consulta (Dia e Turno) -->
+            <section class="quiz-step" id="step-7" data-step="7">
+                <div class="step-content booking-content">
+                    <span class="step-tagline">Etapa 7: Preferência de Atendimento</span>
+                    <h2 class="question-title">Qual o melhor momento para sua Consulta de Planejamento?</h2>
+                    <p class="question-subtitle">Selecione abaixo as opções de sua preferência. Nossa equipe de concierge tentará priorizar esses horários para o seu agendamento definitivo.</p>
+
+                    <!-- Seleção de Dia (JS irá popular as datas dinâmicas) -->
+                    <div class="booking-section">
+                        <h3 class="booking-section-title">1. Escolha a melhor data:</h3>
+                        <div class="booking-selector-grid" id="day-selector-grid">
+                            <!-- Gerado via JS -->
+                            <label class="booking-card">
+                                <input type="radio" name="data_preferida" value="O mais rápido possível" checked required>
+                                <div class="booking-card-content">
+                                    <span class="booking-primary-text">O mais rápido possível</span>
+                                    <span class="booking-sub-text">Prioridade máxima na agenda</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Seleção de Turno/Período -->
+                    <div class="booking-section">
+                        <h3 class="booking-section-title">2. Escolha o período do dia:</h3>
+                        <div class="booking-selector-grid periods-grid">
+                            <label class="booking-card">
+                                <input type="radio" name="periodo_preferido" value="Manhã (08h às 12h)" checked required>
+                                <div class="booking-card-content">
+                                    <span class="booking-primary-text">Manhã</span>
+                                    <span class="booking-sub-text">Das 08h às 12h</span>
+                                </div>
+                            </label>
+                            
+                            <label class="booking-card">
+                                <input type="radio" name="periodo_preferido" value="Tarde (12h às 18h)">
+                                <div class="booking-card-content">
+                                    <span class="booking-primary-text">Tarde</span>
+                                    <span class="booking-sub-text">Das 12h às 18h</span>
+                                </div>
+                            </label>
+
+                            <label class="booking-card">
+                                <input type="radio" name="periodo_preferido" value="Noite (18h às 20h)">
+                                <div class="booking-card-content">
+                                    <span class="booking-primary-text">Noite</span>
+                                    <span class="booking-sub-text">Das 18h às 20h</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-primary ripple btn-next-only" id="btn-confirm-booking">
+                        <span>Confirmar Pré-Agendamento</span>
+                        <div class="loader" id="booking-loader" style="display: none;"></div>
+                        <svg id="btn-booking-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- TELA 8: Página de Obrigado / WhatsApp VIP -->
+            <section class="quiz-step" id="step-8" data-step="8">
+                <div class="step-content thank-you-content">
+                    <div class="success-icon-wrapper animate-checkmark">
+                        <svg class="success-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </div>
+                    
+                    <span class="step-tagline">Pré-Agendamento Concluído</span>
+                    <h2 class="headline-primary">Tudo pronto!</h2>
+                    <p class="subheadline-primary">Recebemos suas informações. Nossa equipe entrará em contato em até <strong>2 horas</strong> para confirmar sua avaliação estética presencial na <strong>Dental Santé</strong>, em Piedade — Jaboatão dos Guararapes.</p>
+                    
+                    <div class="separator-gold"></div>
+                    
+                    <p class="whatsapp-prompt">Para garantir seu horário imediatamente e ter atendimento prioritário, fale agora com a equipe pelo WhatsApp:</p>
+
+                    <a href="#" target="_blank" class="btn-primary btn-whatsapp ripple" id="btn-whatsapp-redirect">
+                        <!-- Ícone do WhatsApp -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.45 5.535 0 10.04-4.501 10.043-10.04 0-2.684-1.044-5.207-2.943-7.107C16.517 1.558 13.999.516 11.32.516c-5.54 0-10.043 4.504-10.046 10.043-.001 1.76.47 3.475 1.366 5.011L1.671 21.84l6.347-1.664zM17.473 14.3c-.318-.16-1.884-.93-2.176-1.036-.291-.106-.504-.16-.716.16-.211.319-.818.103-1.003.319-.185.216-.37.477-.565.694-.196.217-.392.244-.71.084-.318-.16-1.343-.495-2.557-1.578-.945-.843-1.582-1.885-1.768-2.203-.185-.318-.02-.49.139-.648.143-.142.318-.37.477-.557.16-.186.212-.318.318-.53.106-.211.053-.397-.026-.557-.08-.16-.716-1.726-.98-2.364-.258-.62-.52-.536-.715-.546-.185-.01-.397-.012-.61-.012s-.556.08-.847.397c-.292.318-1.112 1.087-1.112 2.65 0 1.564 1.139 3.076 1.298 3.289.16.213 2.24 3.42 5.426 4.792.758.327 1.35.523 1.812.67.762.242 1.455.208 2.004.126.612-.092 1.884-.77 2.149-1.479.266-.71.266-1.318.187-1.445-.079-.128-.291-.208-.61-.368z"/></svg>
+                        <span>Garantir Meu Horário via WhatsApp</span>
+                    </a>
+                </div>
+            </section>
+        </form>
+    </main>
+
+    <!-- Rodapé de Direitos Autorais / Identidade Visual -->
+    <footer class="main-footer">
+        <p>© 2026 Instituto Dental Santé · Piedade, Jaboatão dos Guararapes — Recife/PE · (81) 3094-0025 · Fotos ilustrativas.</p>
+    </footer>
+
+    <!-- Arquivo Lógico JS -->
+    <script src="app.js"></script>
+</body>
+</html>
